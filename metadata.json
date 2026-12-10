@@ -1,0 +1,6 @@
+{
+  "name": "Hayotiy Fan",
+  "description": "Maktab o'quvchilari uchun matematika, fizika va kimyoni real hayotga bog'lab o'rgatuvchi interaktiv EdTech platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
